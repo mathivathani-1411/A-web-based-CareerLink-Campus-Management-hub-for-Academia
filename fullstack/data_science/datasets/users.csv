@@ -1,0 +1,2 @@
+_id,name,email,role,registerNumber,department,year,_class
+69b5297dd474a05665a6ef97,Student Demo,student@college.edu,STUDENT,21CS001,Computer Science & Engineering,III,com.internhub.portal.entity.User

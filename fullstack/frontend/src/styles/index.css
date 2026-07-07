@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ═══════════════════════════════════════════════════════════
+   DESIGN TOKENS
+═══════════════════════════════════════════════════════════ */
+:root {
+  /* Backgrounds */
+  --bg:        #F1F5F9;
+  --bg-alt:    #E2EAF4;
+  --bg-soft:   #D8E4F0;
+  --card:      #FFFFFF;
+  --card-bg:   #FFFFFF;
+  --panel:     #FFFFFF;
+
+  /* Borders */
+  --border:        #DDE5EF;
+  --border2:       #C8D6E5;
+  --border-strong: #A0B4C8;
+
+  /* Primary — deep navy blue */
+  --primary:   #1E40AF;
+  --primary-h: #1A3799;
+  --primary-s: rgba(30, 64, 175, 0.08);
+  --hover-bg:  #EEF2FF;
+
+  /* Accent */
+  --accent:    #2563EB;
+  --accent-s:  rgba(37, 99, 235, 0.08);
+  --teal:      #0891B2;
+  --teal-s:    rgba(8, 145, 178, 0.08);
+  --indigo:    #4F46E5;
+  --indigo-s:  rgba(79, 70, 229, 0.08);
+
+  /* Indigo scale */
+  --indigo-50:  #EEF2FF;
+  --indigo-100: #E0E7FF;
+  --indigo-200: #C7D2FE;
+  --indigo-300: #A5B4FC;
+  --indigo-400: #818CF8;
+  --indigo-500: #6366F1;
+  --indigo-600: #4F46E5;
+  --indigo-700: #4338CA;
+  --indigo-800: #3730A3;
+  --indigo-900: #312E81;
+
+  /* Status */
+  --success:   #059669;
+  --success-s: rgba(5, 150, 105, 0.08);
+  --green:     #059669;
+  --green-s:   rgba(5, 150, 105, 0.08);
+
+  --warning:   #D97706;
+  --warning-s: rgba(217, 119, 6, 0.08);
+  --yellow:    #D97706;
+  --yellow-s:  rgba(217, 119, 6, 0.08);
+
+  --error:     #DC2626;
+  --error-s:   rgba(220, 38, 38, 0.08);
+  --red:       #DC2626;
+  --red-s:     rgba(220, 38, 38, 0.08);
+
+  /* Text */
+  --text:       #0F172A;
+  --text-soft:  #475569;
+  --text-muted: #94A3B8;
+  --text2:      #475569;
+  --text3:      #94A3B8;
+  --text4:      #CBD5E1;
+
+  /* Typography */
+  --font-display: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body:    'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 4px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 8px 24px rgba(15, 23, 42, 0.10), 0 4px 8px rgba(15, 23, 42, 0.06);
+  --shadow-xl: 0 16px 48px rgba(15, 23, 42, 0.12), 0 8px 16px rgba(15, 23, 42, 0.08);
+
+  /* Radius */
+  --radius:    12px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+  --radius-xs: 6px;
+
+  --transition: 0.18s ease;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   RESET
+═══════════════════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  background: linear-gradient(180deg, #eef6ff 0%, #f8fbff 100%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: var(--font-body); }
+input, select, textarea { font-family: var(--font-body); }
+img { max-width: 100%; display: block; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-alt); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: var(--border-strong); }
+
+/* ═══════════════════════════════════════════════════════════
+   ANIMATIONS
+═══════════════════════════════════════════════════════════ */
+@keyframes fadeIn  { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes slideIn { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: scale(1); } }
+@keyframes spin    { to { transform: rotate(360deg); } }
+
+.animate-fade  { animation: fadeIn  0.3s ease both; }
+.animate-scale { animation: scaleIn 0.25s cubic-bezier(0.16,1,0.3,1) both; }

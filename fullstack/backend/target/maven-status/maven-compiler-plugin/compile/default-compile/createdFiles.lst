@@ -1,0 +1,15 @@
+com\internhub\portal\entity\Application.class
+com\internhub\portal\service\ApplicationService.class
+com\internhub\portal\entity\User$UserRole.class
+com\internhub\portal\service\AnalyticsService.class
+com\internhub\portal\InternHubApplication.class
+com\internhub\portal\config\CorsConfig$1.class
+com\internhub\portal\repository\UserRepository.class
+com\internhub\portal\repository\InternshipRepository.class
+com\internhub\portal\entity\Internship.class
+com\internhub\portal\repository\ApplicationRepository.class
+com\internhub\portal\entity\User.class
+com\internhub\portal\controller\InternshipController.class
+com\internhub\portal\entity\Application$ApplicationStatus.class
+com\internhub\portal\controller\AnalyticsController.class
+com\internhub\portal\config\CorsConfig.class

@@ -1,0 +1,2 @@
+_id,studentName,registerNumber,year,company,role,screenshotName,screenshotPath,status,applicationDate,_class
+69ce3a3af7a8424bc648e5b1,Student Demo,21CS001,III Year,fghj,b,NOC26MG51S354900212 (1).pdf,uploads/application_69ce3a3af7a8424bc648e5b1_11b43ae6.pdf,APPROVED,2026-04-01 18:30:00,com.internhub.portal.entity.Application
